@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My-Porto</title>
+    <link rel="stylesheet" href="app.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo">Portofolio.</a>
+
+      <nav class="navbar">
+        <a href="#home" class="active">Beranda</a>
+        <a href="#about">Tentang Saya</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#portfolio">Portofolio</a>
+        <a href="#certificates">Sertifikat</a>
+        <!-- Tambahan Navigasi -->
+        <a href="#contact">Kontak</a>
+      </nav>
+
+      <div class="hamburger-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-content reveal">
+          <h3>Halo, Semua ! Saya</h3>
+          <h1>Rafi Aldi Putra</h1>
+          <p class="text-animate">Seorang <span class="typing-text"></span></p>
+          <div class="social-media">
+            <a
+              href="https://www.linkedin.com/in/rafialdi-putra-5763812b0/"
+              target="_blank"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="https://github.com/RAFIALDI-SE" target="_blank"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://www.instagram.com/raffi_aldii/" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+          <a href="#contact" class="btn">Hubungi Saya</a>
+        </div>
+        <div class="hero-image reveal">
+          <img src="assets/images/myfoto.png" alt="Foto Profil" />
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="about-img reveal">
+          <img
+            src="assets/images/Rafi_Aldi_Putra_202210370311404.jpeg"
+            alt="Tentang Saya"
+          />
+        </div>
+        <div class="about-content reveal">
+          <h2 class="heading">Tentang <span>Saya</span></h2>
+          <h3>Saya Pengembang Web & Network Engineer!</h3>
+          <p>
+            Saya adalah mahasiswa Teknik Informatika Universitas Muhammadiyah
+            Malang yang berfokus pada rekayasa perangkat lunak dan infrastruktur
+            jaringan. Di bidang web development, saya menguasai HTML, CSS,
+            JavaScript, MySQL, dan framework Laravel, dengan pengalaman praktis
+            membangun aplikasi web dan mobile (Flutter) di PT Imersa Solusi
+            Teknologi.
+          </p>
+          <p style="margin-top: 1rem">
+            Sementara di bidang networking, saya aktif mendalami administrasi
+            jaringan lewat Cisco Networking Academy serta pelatihan intensif
+            bersertifikasi MikroTik dan Cisco CCNA (200-301). Dengan kombinasi
+            keahlian ini, saya siap menciptakan solusi sistem yang efisien,
+            aman, dan berskala besar.
+          </p>
+          <a
+            href="assets/images/Rafi_Aldi_Putra_CV.pdf"
+            target="_blank"
+            class="btn"
+            >Unduh CV</a
+          >
+        </div>
+      </section>
+
+      <section id="skills" class="skills section">
+        <h2 class="heading reveal">Keahlian <span>Saya</span></h2>
+        <div class="skills-container">
+          <div class="skill-card reveal">
+            <img src="assets/images/GNS3.jpg" alt="GNS3" />
+            <h3>GNS3</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img
+              src="assets/images/vmwareworkstation.jpg"
+              alt="VmWare Workstation"
+            />
+            <h3>VMWare</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/images/virtualbox.jpg" alt="Virtual Box" />
+            <h3>VirtualBox</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/images/Mikrotik.jpg" alt="Mikrotik" />
+            <h3>Mikrotik</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/images/Ciscologo.jpg" alt="Cisco" />
+            <h3>Cisco</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/images/Html.jpg" alt="HTML" />
+            <h3>HTML5</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/images/CSS.jpg" alt="CSS" />
+            <h3>CSS3</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/images/js.jpg" alt="JavaScript" />
+            <h3>JavaScript</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/images/mysql.jpg" alt="MySQL" />
+            <h3>MySQL</h3>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/images/laravel.jpg" alt="Laravel" />
+            <h3>Laravel</h3>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio section">
+        <h2 class="heading reveal">Proyek <span>Terbaru</span></h2>
+        <div class="portfolio-container">
+          <div class="portfolio-box reveal">
+            <img src="assets/images/Network_Automation.jpg" alt="Proyek 2" />
+            <div class="portfolio-layer">
+              <h4>Network Automation Paramiko & Netmiko</h4>
+              <p>
+                Melakukan Network Automation pada perangkat cisco dan mikrotik
+                pada GNS3.
+              </p>
+              <a
+                href="https://github.com/RAFIALDI-SE/Network-Automation-with-Paramiko"
+                target="_blank"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <div class="portfolio-box reveal">
+            <img src="assets/images/mojowarno2.png" alt="Proyek 1" />
+            <div class="portfolio-layer">
+              <h4>Website Penyewaan Alat Camping</h4>
+              <p>
+                Mengembangkan platform penyewaan online menggunakan laravel dan
+                integrasi QR Code.
+              </p>
+              <a
+                href="https://github.com/RAFIALDI-SE/Mojowarno-Outdoor-Gear"
+                target="_blank"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+          <div class="portfolio-box reveal">
+            <img src="assets/images/ecommerce.png" alt="Proyek 3" />
+            <div class="portfolio-layer">
+              <h4>Website E-Commerce Sepatu</h4>
+              <p>Membuat Website Ecommerce Sepatu dengan validasi via admin.</p>
+              <a
+                href="https://github.com/RAFIALDI-SE/Web-Ecommerce-Sneakers-Laravel-11"
+                target="_blank"
+                ><i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="certificates" class="certificates section">
+        <h2 class="heading reveal">Sertifikat <span>Saya</span></h2>
+        <div class="certificates-container">
+          <div class="certificate-card reveal">
+            <div class="cert-img">
+              <img
+                src="assets/images/Sertifikat1.jpg"
+                alt="Sertifikat Network Administrator (Digital Talent Academy)"
+              />
+            </div>
+            <div class="cert-info">
+              <h3>Associate Network Administrator (Digital Talent Academy)</h3>
+              <p>Digital Talent Academy</p>
+              <a
+                href="https://drive.google.com/file/d/1cAn1PnW0szaoruVDQc9oLuVRqdNw2gh5/view"
+                target="_blank"
+                class="cert-btn"
+                >Lihat Kredensial</a
+              >
+            </div>
+          </div>
+
+          <div class="certificate-card reveal">
+            <div class="cert-img">
+              <img
+                src="assets/images/Sertifikat2.jpg"
+                alt="Sertifikat Mikrotik"
+              />
+            </div>
+            <div class="cert-info">
+              <h3>Mikrotik Administration</h3>
+              <p>Aguna Course</p>
+              <a
+                href="https://apidev.agunacourse.com/media/media/certificate/AC-757-41194598-67.pdf"
+                target="_blank"
+                class="cert-btn"
+                >Lihat Kredensial</a
+              >
+            </div>
+          </div>
+          <div class="certificate-card reveal">
+            <div class="cert-img">
+              <img
+                src="assets/images/Sertifikat3.jpg"
+                alt="Sertifikat ITBOX CCNA"
+              />
+            </div>
+            <div class="cert-info">
+              <h3>Computer Network Course Level Advanced</h3>
+              <p>ITBOX</p>
+              <a
+                href="https://itbox.id/certificate-verifier/13EEAFCE3-13F090F56-12D3638A1"
+                target="_blank"
+                class="cert-btn"
+                >Lihat Kredensial</a
+              >
+            </div>
+          </div>
+          <div class="certificate-card reveal">
+            <div class="cert-img">
+              <img
+                src="assets/images/Sertifikat4.jpg"
+                alt="Sertifikat pemrograman web"
+              />
+            </div>
+            <div class="cert-info">
+              <h3>Belajar Dasar Pemrograman Web</h3>
+              <p>Dicoding Indonesia</p>
+              <a
+                href="https://www.dicoding.com/certificates/2VX3RV6J3ZYQ"
+                target="_blank"
+                class="cert-btn"
+                >Lihat Kredensial</a
+              >
+            </div>
+          </div>
+          <div class="certificate-card reveal">
+            <div class="cert-img">
+              <img
+                src="assets/images/Sertifikat5.jpg"
+                alt="Sertifikat JavaScript"
+              />
+            </div>
+            <div class="cert-info">
+              <h3>Belajar Dasar Pemrograman JavaScript</h3>
+              <p>Dicoding Indonesia</p>
+              <a
+                href="https://www.dicoding.com/certificates/GRX5JW50KX0M"
+                target="_blank"
+                class="cert-btn"
+                >Lihat Kredensial</a
+              >
+            </div>
+          </div>
+          <div class="certificate-card reveal">
+            <div class="cert-img">
+              <img src="assets/images/Sertifikat6.jpg" alt="Sertifikat Cisco" />
+            </div>
+            <div class="cert-info">
+              <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+              <p>Cisco Networking Academy</p>
+              <a
+                href="https://www.credly.com/badges/8634cbb4-06f2-43d3-9d38-448d73192dc3/linked_in_profile"
+                target="_blank"
+                class="cert-btn"
+                >Lihat Kredensial</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <h2 class="heading reveal">Hubungi <span>Saya</span></h2>
+
+        <form id="contact-form" class="reveal">
+          <input
+            type="hidden"
+            name="access_key"
+            value="459cc337-dbd6-4a2e-9a4a-b13e6f0caefd"
+          />
+
+          <input
+            type="checkbox"
+            name="botcheck"
+            class="hidden-honeypot"
+            style="display: none"
+          />
+
+          <div class="input-box">
+            <input
+              type="text"
+              name="nama"
+              placeholder="Nama Lengkap"
+              required
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="Alamat Email"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <input type="tel" name="nomor_hp" placeholder="Nomor Telepon" />
+            <input
+              type="text"
+              name="subjek"
+              placeholder="Subjek Email"
+              required
+            />
+          </div>
+          <textarea
+            name="pesan"
+            cols="30"
+            rows="10"
+            placeholder="Pesan Anda"
+            required
+          ></textarea>
+
+          <button type="submit" id="form-btn" class="btn">Kirim Pesan</button>
+          <div
+            id="form-result"
+            style="margin-top: 1.5rem; font-weight: 500"
+          ></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-text">
+        <p>
+          Copyright &copy; 2024 oleh Rafi Aldi Putra | Hak Cipta Dilindungi.
+        </p>
+      </div>
+      <div class="footer-icon-top">
+        <a href="#home"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
